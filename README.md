@@ -1,6 +1,7 @@
 # stws-generator
 Streamlit Workspace Generator
 
+```teks
 streamlit-workspace/        # Layer 1 : Mengelola konfigurasi, dependency bersama, standar pengembangan, dan dokumentasi keseluruhan.
 │
 ├── README.md
@@ -126,7 +127,7 @@ streamlit-workspace/        # Layer 1 : Mengelola konfigurasi, dependency bersam
 └── .github/
     └── workflows/
         └── tests.yml
-		
+```
 
 # Detail dari folder /projects/project1/docs/
 
@@ -217,6 +218,8 @@ Riwayat perubahan knowledge base. Entri disusun menurut tanggal dan memuat ringk
 Dokumen ini. Digunakan untuk memahami struktur repository dan tempat menambah source code maupun dokumentasi.
 
 # Detail dari /projects/project1/src/
+
+```teks
 projects/project1/src/ 
 │
 ├── config/
@@ -309,6 +312,7 @@ projects/project1/src/
     ├── test_providers.py
     ├── test_repositories.py
     └── test_services.py
+```
 
 | Direktori        | Tanggung jawab                     |
 | ---------------- | ---------------------------------- |
